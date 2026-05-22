@@ -34,8 +34,7 @@ script.js
 - Git & GitHub basics
 
 ## 🔗 Live Demo
-
-Coming Soon...
+https://todo-app-dun-beta-29.vercel.app/
 
 ## 📸 Screenshot
 
